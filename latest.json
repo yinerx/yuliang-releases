@@ -1,18 +1,18 @@
 {
-  "versionCode": 28,
-  "versionName": "1.4.11",
-  "changelog": "- 每块小组件都可以单独选择圆环数字显示「跟随设置 / 剩得最少 / 5 小时 / 每周」。默认跟随设置里的「圆环显示」；Grok 不受影响。\n- 额度一览小组件改为主焦点圆环，并按来源分组列出明细。同时修了行会消失、下半截一直空着的问题。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.10 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.11/yuliang-1.4.11.apk",
-  "tag_name": "v1.4.11",
-  "name": "余光 1.4.11",
-  "body": "- 每块小组件都可以单独选择圆环数字显示「跟随设置 / 剩得最少 / 5 小时 / 每周」。默认跟随设置里的「圆环显示」；Grok 不受影响。\n- 额度一览小组件改为主焦点圆环，并按来源分组列出明细。同时修了行会消失、下半截一直空着的问题。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.10 直接覆盖安装即可。",
-  "published_at": "2026-11-29T04:40:59Z",
-  "apk_name": "yuliang-1.4.11.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.11/yuliang-1.4.11.apk",
-  "size": 16328640,
-  "sha256": "13ba3a0eb845f03e1781eb757f4f7480d1d8855b7529af763891457067f0309d",
+  "versionCode": 30,
+  "versionName": "1.4.12",
+  "changelog": "- Google Fi 风格小组件改版（2×2 圆盘、明细/额度一览圆角卡）、两端圆头进度、底部来源图标、每个小组件可选浅色/深色/跟随系统。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.11 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.12/yuliang-1.4.12.apk",
+  "tag_name": "v1.4.12",
+  "name": "余光 1.4.12",
+  "body": "- Google Fi 风格小组件改版（2×2 圆盘、明细/额度一览圆角卡）、两端圆头进度、底部来源图标、每个小组件可选浅色/深色/跟随系统。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.11 直接覆盖安装即可。",
+  "published_at": "2026-11-30T13:38:30Z",
+  "apk_name": "yuliang-1.4.12.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.12/yuliang-1.4.12.apk",
+  "size": 16347857,
+  "sha256": "07745328fb1490b9e7eee00358a06d89c49110bfabc599395dce1ed2a652c732",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@3f5e7c8c81123f71ae4a0395fd381401afa5e08e/apk/yuliang-1.4.11.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@3f5e7c8c81123f71ae4a0395fd381401afa5e08e/apk/yuliang-1.4.11.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@f3e9cf25f0b41bb9d126cda1c8aa7847e9456b34/apk/yuliang-1.4.12.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@f3e9cf25f0b41bb9d126cda1c8aa7847e9456b34/apk/yuliang-1.4.12.apk"
   ]
 }
