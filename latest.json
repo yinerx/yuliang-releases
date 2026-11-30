@@ -1,18 +1,18 @@
 {
-  "versionCode": 30,
-  "versionName": "1.4.12",
-  "changelog": "- Google Fi 风格小组件改版（2×2 圆盘、明细/额度一览圆角卡）、两端圆头进度、底部来源图标、每个小组件可选浅色/深色/跟随系统。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.11 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.12/yuliang-1.4.12.apk",
-  "tag_name": "v1.4.12",
-  "name": "余光 1.4.12",
-  "body": "- Google Fi 风格小组件改版（2×2 圆盘、明细/额度一览圆角卡）、两端圆头进度、底部来源图标、每个小组件可选浅色/深色/跟随系统。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.11 直接覆盖安装即可。",
-  "published_at": "2026-11-30T13:38:30Z",
-  "apk_name": "yuliang-1.4.12.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.12/yuliang-1.4.12.apk",
-  "size": 16347857,
-  "sha256": "07745328fb1490b9e7eee00358a06d89c49110bfabc599395dce1ed2a652c732",
+  "versionCode": 32,
+  "versionName": "1.4.13",
+  "changelog": "- 图表刻度和日期更清晰；4×4 额度一览放不下时整行省略并显示「另有 N 项」；小组件字号最小 11sp；来源切换等分段按钮换成 Material 3 按钮组。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.12 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.13/yuliang-1.4.13.apk",
+  "tag_name": "v1.4.13",
+  "name": "余光 1.4.13",
+  "body": "- 图表刻度和日期更清晰；4×4 额度一览放不下时整行省略并显示「另有 N 项」；小组件字号最小 11sp；来源切换等分段按钮换成 Material 3 按钮组。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.12 直接覆盖安装即可。",
+  "published_at": "2026-11-30T15:37:52Z",
+  "apk_name": "yuliang-1.4.13.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.13/yuliang-1.4.13.apk",
+  "size": 16347849,
+  "sha256": "44cac776f1f09915a8a1bd26656c337ebcbf47821e672dc1512d974fb59d1d67",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@f3e9cf25f0b41bb9d126cda1c8aa7847e9456b34/apk/yuliang-1.4.12.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@f3e9cf25f0b41bb9d126cda1c8aa7847e9456b34/apk/yuliang-1.4.12.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@c54bae3f0564f063a5649239dded63a6411c140f/apk/yuliang-1.4.13.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@c54bae3f0564f063a5649239dded63a6411c140f/apk/yuliang-1.4.13.apk"
   ]
 }
