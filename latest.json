@@ -1,18 +1,18 @@
 {
-  "versionCode": 32,
-  "versionName": "1.4.13",
-  "changelog": "- 图表刻度和日期更清晰；4×4 额度一览放不下时整行省略并显示「另有 N 项」；小组件字号最小 11sp；来源切换等分段按钮换成 Material 3 按钮组。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.12 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.13/yuliang-1.4.13.apk",
-  "tag_name": "v1.4.13",
-  "name": "余光 1.4.13",
-  "body": "- 图表刻度和日期更清晰；4×4 额度一览放不下时整行省略并显示「另有 N 项」；小组件字号最小 11sp；来源切换等分段按钮换成 Material 3 按钮组。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.12 直接覆盖安装即可。",
-  "published_at": "2026-11-30T15:37:52Z",
-  "apk_name": "yuliang-1.4.13.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.13/yuliang-1.4.13.apk",
-  "size": 16347849,
-  "sha256": "44cac776f1f09915a8a1bd26656c337ebcbf47821e672dc1512d974fb59d1d67",
+  "versionCode": 35,
+  "versionName": "1.4.14",
+  "changelog": "- 界面细节第二轮打磨：动效改为更稳的标准节奏，只有主环刷新保留弹性；正文字号回到 16sp；卡片和对话框圆角更大；主环百分比数字更粗。\n- 设置页：「当前由壁纸决定」胶囊更清楚；说明按钮和状态卡里的「去设置 / 去关闭」触控区域加大到 48dp；状态卡「正常」恢复为跟随主题微调的绿色，异常仍为红色。\n- Gemini 设置：大字体下邮箱可换行显示完整；Cookie 获取说明改成 1. 2. 3. 编号步骤。\n- 小组件：进度条轨道更容易看清；配置页顶栏加了返回按钮；4×4 放不下时只在底部显示一处「另有 N 项」，不再重复显示「+N 项」。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.13 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.14/yuliang-1.4.14.apk",
+  "tag_name": "v1.4.14",
+  "name": "余光 1.4.14",
+  "body": "- 界面细节第二轮打磨：动效改为更稳的标准节奏，只有主环刷新保留弹性；正文字号回到 16sp；卡片和对话框圆角更大；主环百分比数字更粗。\n- 设置页：「当前由壁纸决定」胶囊更清楚；说明按钮和状态卡里的「去设置 / 去关闭」触控区域加大到 48dp；状态卡「正常」恢复为跟随主题微调的绿色，异常仍为红色。\n- Gemini 设置：大字体下邮箱可换行显示完整；Cookie 获取说明改成 1. 2. 3. 编号步骤。\n- 小组件：进度条轨道更容易看清；配置页顶栏加了返回按钮；4×4 放不下时只在底部显示一处「另有 N 项」，不再重复显示「+N 项」。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.13 直接覆盖安装即可。",
+  "published_at": "2026-11-30T17:34:40Z",
+  "apk_name": "yuliang-1.4.14.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.14/yuliang-1.4.14.apk",
+  "size": 16364233,
+  "sha256": "05e54528f191df7f4b267d5a3251f1cef040499ea715951dfb2e1f69e8f4e9f4",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@c54bae3f0564f063a5649239dded63a6411c140f/apk/yuliang-1.4.13.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@c54bae3f0564f063a5649239dded63a6411c140f/apk/yuliang-1.4.13.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@7fa80b13198177dfaa4dbe0b1272f2d276d10b42/apk/yuliang-1.4.14.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@7fa80b13198177dfaa4dbe0b1272f2d276d10b42/apk/yuliang-1.4.14.apk"
   ]
 }
