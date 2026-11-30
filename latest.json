@@ -1,18 +1,18 @@
 {
-  "versionCode": 36,
-  "versionName": "1.4.15",
-  "changelog": "- 首页右上角的齿轮换成运行状态灯：红色表示有问题会影响后台刷新，黄色表示建议检查，绿色表示一切正常。点开就是新的「运行状态」页，每一项都能直接去处理。\n- 不想处理的提醒可以点「忽略」，首页状态灯就不再因为它亮起；运行状态页里仍会列出来，随时可以「去处理」或「恢复」。问题解决后，忽略标记会自动清掉，再出问题还会提醒。\n- 设置拆成右上角菜单里的四页：账号与额度来源、外观与显示、刷新与后台保活、更新与关于，菜单里直接显示每页的当前状态。原来的设置项都还在。\n- 退出登录挪到「账号与额度来源」，点了会先确认，不会再误触退出。\n- 新增一项检查：开了通知栏常驻百分比但系统通知被关时，会提示去打开通知。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.14 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.15/yuliang-1.4.15.apk",
-  "tag_name": "v1.4.15",
-  "name": "余光 1.4.15",
-  "body": "- 首页右上角的齿轮换成运行状态灯：红色表示有问题会影响后台刷新，黄色表示建议检查，绿色表示一切正常。点开就是新的「运行状态」页，每一项都能直接去处理。\n- 不想处理的提醒可以点「忽略」，首页状态灯就不再因为它亮起；运行状态页里仍会列出来，随时可以「去处理」或「恢复」。问题解决后，忽略标记会自动清掉，再出问题还会提醒。\n- 设置拆成右上角菜单里的四页：账号与额度来源、外观与显示、刷新与后台保活、更新与关于，菜单里直接显示每页的当前状态。原来的设置项都还在。\n- 退出登录挪到「账号与额度来源」，点了会先确认，不会再误触退出。\n- 新增一项检查：开了通知栏常驻百分比但系统通知被关时，会提示去打开通知。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.14 直接覆盖安装即可。",
-  "published_at": "2026-11-30T19:59:24Z",
-  "apk_name": "yuliang-1.4.15.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.15/yuliang-1.4.15.apk",
-  "size": 16397001,
-  "sha256": "b2e9393856ce5c576e1a02af676b3ef35541f262ef0148f57b858f15d148f6d3",
+  "versionCode": 37,
+  "versionName": "1.4.16",
+  "changelog": "- 设置和运行状态页改回更安静的风格：浅灰底上的白色分组列表、圆形色调图标；红色用三角、黄色用 i、绿色用勾，不靠形状爆炸来区分。首页状态灯和右上角菜单也一起收了一次，菜单里仍会显示每页的当前值。\n- 「刷新与后台保活」里的状态摘要改成短名称（例如「电池优化 · 自启动（已忽略）」），不再被长标题挤得换行难看；刷新间隔也回到普通的分段选择。\n- 功能没有改：状态灯、忽略与恢复、四页设置、退出登录前确认都还在。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.15 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.16/yuliang-1.4.16.apk",
+  "tag_name": "v1.4.16",
+  "name": "余光 1.4.16",
+  "body": "- 设置和运行状态页改回更安静的风格：浅灰底上的白色分组列表、圆形色调图标；红色用三角、黄色用 i、绿色用勾，不靠形状爆炸来区分。首页状态灯和右上角菜单也一起收了一次，菜单里仍会显示每页的当前值。\n- 「刷新与后台保活」里的状态摘要改成短名称（例如「电池优化 · 自启动（已忽略）」），不再被长标题挤得换行难看；刷新间隔也回到普通的分段选择。\n- 功能没有改：状态灯、忽略与恢复、四页设置、退出登录前确认都还在。\n\n检查更新和下载安装都没有改。签名和以前一致，从 1.4.15 直接覆盖安装即可。",
+  "published_at": "2026-11-30T20:38:26Z",
+  "apk_name": "yuliang-1.4.16.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.16/yuliang-1.4.16.apk",
+  "size": 16396997,
+  "sha256": "ce0039b89e2058ceb71a15784931d4642e3d566e138e9f1eebebaae2935ce5ad",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@cad1ee24b05c16146d85623e0eb4585796b9a93c/apk/yuliang-1.4.15.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@cad1ee24b05c16146d85623e0eb4585796b9a93c/apk/yuliang-1.4.15.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@3947e5bb8f4546da2d8eec48157888dc25640c99/apk/yuliang-1.4.16.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@3947e5bb8f4546da2d8eec48157888dc25640c99/apk/yuliang-1.4.16.apk"
   ]
 }
