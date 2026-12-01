@@ -1,18 +1,18 @@
 {
-  "versionCode": 40,
-  "versionName": "1.4.18",
-  "changelog": "- 首页大圆环下面的重置时间精确到小时，例如「2天23小时后重置」；不到一天显示「5小时后重置」，不到一小时显示「20分钟后重置」。Grok、Antigravity、Gemini 都一样。\n- Grok 首页去掉了单独的「重置 · 每周」卡片，重置时间只在圆环下面显示一次；原来卡片里的「按现在的速度…」提示也一起去掉了。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.17 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.18/yuliang-1.4.18.apk",
-  "tag_name": "v1.4.18",
-  "name": "余光 1.4.18",
-  "body": "- 首页大圆环下面的重置时间精确到小时，例如「2天23小时后重置」；不到一天显示「5小时后重置」，不到一小时显示「20分钟后重置」。Grok、Antigravity、Gemini 都一样。\n- Grok 首页去掉了单独的「重置 · 每周」卡片，重置时间只在圆环下面显示一次；原来卡片里的「按现在的速度…」提示也一起去掉了。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.17 直接覆盖安装即可。",
-  "published_at": "2026-12-01T08:04:27Z",
-  "apk_name": "yuliang-1.4.18.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.18/yuliang-1.4.18.apk",
-  "size": 16418005,
-  "sha256": "41e70dfd56301be2254c0e2a177cfd827f7f2be7352339e968fb8c9cf87f60ea",
+  "versionCode": 41,
+  "versionName": "1.4.19",
+  "changelog": "- 小组件额度剩余不超过 20% 或已经用完时，优先显示重置倒计时；2×2 圆环保留，偏低为琥珀色、用尽为红色。\n- 4×2 单来源小组件改成宽卡：去掉圆环，用两行窗口展示（重置折进标题，右侧百分比，下面是实心进度条）。\n- 首页增加数据新鲜度（例如「2分钟前更新」），重置时间精确到钟点（例如「3天后重置 · 周一 12:00」）。\n- 产品用量和来源窗口改成系统设置式列表。\n- 设置「小组件显示」下增加说明：额度剩 20% 以下或用完时，小组件会优先显示倒计时，颜色也会变成琥珀色或红色。\n- 去掉产品用量卡头上重复的「占整池额度的百分比」；首页列表底槽与小组件进度条、2×2 环槽共用一色；浅色琥珀色文字对比度达到 4.5:1。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.18 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.19/yuliang-1.4.19.apk",
+  "tag_name": "v1.4.19",
+  "name": "余光 1.4.19",
+  "body": "- 小组件额度剩余不超过 20% 或已经用完时，优先显示重置倒计时；2×2 圆环保留，偏低为琥珀色、用尽为红色。\n- 4×2 单来源小组件改成宽卡：去掉圆环，用两行窗口展示（重置折进标题，右侧百分比，下面是实心进度条）。\n- 首页增加数据新鲜度（例如「2分钟前更新」），重置时间精确到钟点（例如「3天后重置 · 周一 12:00」）。\n- 产品用量和来源窗口改成系统设置式列表。\n- 设置「小组件显示」下增加说明：额度剩 20% 以下或用完时，小组件会优先显示倒计时，颜色也会变成琥珀色或红色。\n- 去掉产品用量卡头上重复的「占整池额度的百分比」；首页列表底槽与小组件进度条、2×2 环槽共用一色；浅色琥珀色文字对比度达到 4.5:1。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.18 直接覆盖安装即可。",
+  "published_at": "2026-12-01T11:33:50Z",
+  "apk_name": "yuliang-1.4.19.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.19/yuliang-1.4.19.apk",
+  "size": 16434321,
+  "sha256": "23b980154563b88367818790ec8f5f93de29f076e85fb77bd84f602b8149dfcf",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@68474ce29b5e53d848dacd15b714e4396d55fbeb/apk/yuliang-1.4.18.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@68474ce29b5e53d848dacd15b714e4396d55fbeb/apk/yuliang-1.4.18.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@ce070ae41492ac1fef6f7b68f3ad081c63e67e2b/apk/yuliang-1.4.19.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@ce070ae41492ac1fef6f7b68f3ad081c63e67e2b/apk/yuliang-1.4.19.apk"
   ]
 }
