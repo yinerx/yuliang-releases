@@ -1,18 +1,18 @@
 {
-  "versionCode": 41,
-  "versionName": "1.4.19",
-  "changelog": "- 小组件额度剩余不超过 20% 或已经用完时，优先显示重置倒计时；2×2 圆环保留，偏低为琥珀色、用尽为红色。\n- 4×2 单来源小组件改成宽卡：去掉圆环，用两行窗口展示（重置折进标题，右侧百分比，下面是实心进度条）。\n- 首页增加数据新鲜度（例如「2分钟前更新」），重置时间精确到钟点（例如「3天后重置 · 周一 12:00」）。\n- 产品用量和来源窗口改成系统设置式列表。\n- 设置「小组件显示」下增加说明：额度剩 20% 以下或用完时，小组件会优先显示倒计时，颜色也会变成琥珀色或红色。\n- 去掉产品用量卡头上重复的「占整池额度的百分比」；首页列表底槽与小组件进度条、2×2 环槽共用一色；浅色琥珀色文字对比度达到 4.5:1。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.18 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.19/yuliang-1.4.19.apk",
-  "tag_name": "v1.4.19",
-  "name": "余光 1.4.19",
-  "body": "- 小组件额度剩余不超过 20% 或已经用完时，优先显示重置倒计时；2×2 圆环保留，偏低为琥珀色、用尽为红色。\n- 4×2 单来源小组件改成宽卡：去掉圆环，用两行窗口展示（重置折进标题，右侧百分比，下面是实心进度条）。\n- 首页增加数据新鲜度（例如「2分钟前更新」），重置时间精确到钟点（例如「3天后重置 · 周一 12:00」）。\n- 产品用量和来源窗口改成系统设置式列表。\n- 设置「小组件显示」下增加说明：额度剩 20% 以下或用完时，小组件会优先显示倒计时，颜色也会变成琥珀色或红色。\n- 去掉产品用量卡头上重复的「占整池额度的百分比」；首页列表底槽与小组件进度条、2×2 环槽共用一色；浅色琥珀色文字对比度达到 4.5:1。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.18 直接覆盖安装即可。",
-  "published_at": "2026-12-01T11:33:50Z",
-  "apk_name": "yuliang-1.4.19.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.19/yuliang-1.4.19.apk",
+  "versionCode": 42,
+  "versionName": "1.4.20",
+  "changelog": "- 首页环形进度卡改版：Grok、Antigravity、Gemini 都改成「圆环、当前套餐名、重置倒计时和钟点、更新时间」一张独立卡片。\n- Gemini 的套餐名显示为 Google AI Pro。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.19 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.20/yuliang-1.4.20.apk",
+  "tag_name": "v1.4.20",
+  "name": "余光 1.4.20",
+  "body": "- 首页环形进度卡改版：Grok、Antigravity、Gemini 都改成「圆环、当前套餐名、重置倒计时和钟点、更新时间」一张独立卡片。\n- Gemini 的套餐名显示为 Google AI Pro。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.19 直接覆盖安装即可。",
+  "published_at": "2026-12-01T16:14:15Z",
+  "apk_name": "yuliang-1.4.20.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.20/yuliang-1.4.20.apk",
   "size": 16434321,
-  "sha256": "23b980154563b88367818790ec8f5f93de29f076e85fb77bd84f602b8149dfcf",
+  "sha256": "a8723ed0fc75186acae375e2cc67acc558317497161abe59c0e2cf221056328c",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@ce070ae41492ac1fef6f7b68f3ad081c63e67e2b/apk/yuliang-1.4.19.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@ce070ae41492ac1fef6f7b68f3ad081c63e67e2b/apk/yuliang-1.4.19.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@a5ff1cbcc85cbaac778b2ec3faf0ce058edb3bbb/apk/yuliang-1.4.20.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@a5ff1cbcc85cbaac778b2ec3faf0ce058edb3bbb/apk/yuliang-1.4.20.apk"
   ]
 }
