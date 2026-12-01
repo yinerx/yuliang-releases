@@ -1,18 +1,18 @@
 {
-  "versionCode": 42,
-  "versionName": "1.4.20",
-  "changelog": "- 首页环形进度卡改版：Grok、Antigravity、Gemini 都改成「圆环、当前套餐名、重置倒计时和钟点、更新时间」一张独立卡片。\n- Gemini 的套餐名显示为 Google AI Pro。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.19 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.20/yuliang-1.4.20.apk",
-  "tag_name": "v1.4.20",
-  "name": "余光 1.4.20",
-  "body": "- 首页环形进度卡改版：Grok、Antigravity、Gemini 都改成「圆环、当前套餐名、重置倒计时和钟点、更新时间」一张独立卡片。\n- Gemini 的套餐名显示为 Google AI Pro。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.19 直接覆盖安装即可。",
-  "published_at": "2026-12-01T16:14:15Z",
-  "apk_name": "yuliang-1.4.20.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.20/yuliang-1.4.20.apk",
-  "size": 16434321,
-  "sha256": "a8723ed0fc75186acae375e2cc67acc558317497161abe59c0e2cf221056328c",
+  "versionCode": 43,
+  "versionName": "1.4.21",
+  "changelog": "- 首页右上角的状态图标去掉了，保活状态可以在 ⋮ 菜单和设置里的「刷新与保活」查看。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.20 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.21/yuliang-1.4.21.apk",
+  "tag_name": "v1.4.21",
+  "name": "余光 1.4.21",
+  "body": "- 首页右上角的状态图标去掉了，保活状态可以在 ⋮ 菜单和设置里的「刷新与保活」查看。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.20 直接覆盖安装即可。",
+  "published_at": "2026-12-01T16:41:03Z",
+  "apk_name": "yuliang-1.4.21.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.21/yuliang-1.4.21.apk",
+  "size": 16417937,
+  "sha256": "149c8120bf76d0fa7abf014a9e50b634dc983bb45115b671e2b7cc801c76c504",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@a5ff1cbcc85cbaac778b2ec3faf0ce058edb3bbb/apk/yuliang-1.4.20.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@a5ff1cbcc85cbaac778b2ec3faf0ce058edb3bbb/apk/yuliang-1.4.20.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@e8b9329167e2f8c5199ca4745d2868032b1c1286/apk/yuliang-1.4.21.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@e8b9329167e2f8c5199ca4745d2868032b1c1286/apk/yuliang-1.4.21.apk"
   ]
 }
