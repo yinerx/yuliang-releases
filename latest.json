@@ -1,18 +1,18 @@
 {
-  "versionCode": 43,
-  "versionName": "1.4.21",
-  "changelog": "- 首页右上角的状态图标去掉了，保活状态可以在 ⋮ 菜单和设置里的「刷新与保活」查看。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.20 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.21/yuliang-1.4.21.apk",
-  "tag_name": "v1.4.21",
-  "name": "余光 1.4.21",
-  "body": "- 首页右上角的状态图标去掉了，保活状态可以在 ⋮ 菜单和设置里的「刷新与保活」查看。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.20 直接覆盖安装即可。",
-  "published_at": "2026-12-01T16:41:03Z",
-  "apk_name": "yuliang-1.4.21.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.21/yuliang-1.4.21.apk",
-  "size": 16417937,
-  "sha256": "149c8120bf76d0fa7abf014a9e50b634dc983bb45115b671e2b7cc801c76c504",
+  "versionCode": 44,
+  "versionName": "1.4.22",
+  "changelog": "- 反重力和 Gemini 的「5 小时」「每周」额度换成了热力格：每个窗口一块方格，已用多少一眼就能看出来，重置时间写在格子下面。\n- 首页圆环和额度颜色改成按「已用了多少」来定：已用不到 70% 是绿色，70%–90% 是橙色，90% 及以上是红橙色，用完是红色。原来「剩余 20% 就变琥珀色」的规则去掉了。\n- Grok 的「各产品用量」改成 10×10 华夫格，每一格是整个额度的 1%。\n\n小组件没有改，检查更新也没有改。签名和以前一致，从 1.4.21 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.22/yuliang-1.4.22.apk",
+  "tag_name": "v1.4.22",
+  "name": "余光 1.4.22",
+  "body": "- 反重力和 Gemini 的「5 小时」「每周」额度换成了热力格：每个窗口一块方格，已用多少一眼就能看出来，重置时间写在格子下面。\n- 首页圆环和额度颜色改成按「已用了多少」来定：已用不到 70% 是绿色，70%–90% 是橙色，90% 及以上是红橙色，用完是红色。原来「剩余 20% 就变琥珀色」的规则去掉了。\n- Grok 的「各产品用量」改成 10×10 华夫格，每一格是整个额度的 1%。\n\n小组件没有改，检查更新也没有改。签名和以前一致，从 1.4.21 直接覆盖安装即可。",
+  "published_at": "2026-12-01T18:19:42Z",
+  "apk_name": "yuliang-1.4.22.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.22/yuliang-1.4.22.apk",
+  "size": 16450705,
+  "sha256": "10cccb7381bf78ba3f871feac65ef07fe319c367efcfd1c750ad267b4356a774",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@e8b9329167e2f8c5199ca4745d2868032b1c1286/apk/yuliang-1.4.21.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@e8b9329167e2f8c5199ca4745d2868032b1c1286/apk/yuliang-1.4.21.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@695c3d7f85089e2d1599b50489d9a454a5da31ef/apk/yuliang-1.4.22.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@695c3d7f85089e2d1599b50489d9a454a5da31ef/apk/yuliang-1.4.22.apk"
   ]
 }
