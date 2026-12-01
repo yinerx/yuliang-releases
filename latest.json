@@ -1,18 +1,18 @@
 {
-  "versionCode": 39,
-  "versionName": "1.4.17",
-  "changelog": "- 首页大圆环下面的小标签改成显示重置时间（例如「3 天后重置」「5 小时后重置」），不再重复环里已经有的已用/剩余；重置时间未知时不显示。\n- Antigravity 和 Gemini 读取失败或数据过期时，提示条直接放在首页大卡的标题下面，旧数字会变灰；只有一个账号时，大卡和明细合成一张卡。\n- 额度偏低（20% 及以下）统一显示琥珀色，用完统一显示红色并写「已用完」，App 和小组件三种来源都一样；进度条改成纯色。\n- Grok 登录过期只显示一张错误卡；加载时先显示和正式卡一样大的占位；未登录时右上角状态灯显示灰色；下拉刷新不再挡住标题。\n- 设置页深色模式改成黑底加略亮的分组；语言、圆环显示、刷新间隔等不常改的选项改成「点开再选」；Cookie 输入框边框更清楚，「Gemini」分组改名为「Google 账号」。\n- 发现新版本时「下载并安装」是主按钮，下载失败时主按钮是「重试」；验证码过期后只留「重新获取验证码」。\n- 小组件：4×4 一览各组顶部对齐、进度条加长；4×2 一览圆环和来源名放在一起，底部只留一行；2×2 环内文字统一一行；选择小组件时的预览跟随浅色/深色。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.16 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.17/yuliang-1.4.17.apk",
-  "tag_name": "v1.4.17",
-  "name": "余光 1.4.17",
-  "body": "- 首页大圆环下面的小标签改成显示重置时间（例如「3 天后重置」「5 小时后重置」），不再重复环里已经有的已用/剩余；重置时间未知时不显示。\n- Antigravity 和 Gemini 读取失败或数据过期时，提示条直接放在首页大卡的标题下面，旧数字会变灰；只有一个账号时，大卡和明细合成一张卡。\n- 额度偏低（20% 及以下）统一显示琥珀色，用完统一显示红色并写「已用完」，App 和小组件三种来源都一样；进度条改成纯色。\n- Grok 登录过期只显示一张错误卡；加载时先显示和正式卡一样大的占位；未登录时右上角状态灯显示灰色；下拉刷新不再挡住标题。\n- 设置页深色模式改成黑底加略亮的分组；语言、圆环显示、刷新间隔等不常改的选项改成「点开再选」；Cookie 输入框边框更清楚，「Gemini」分组改名为「Google 账号」。\n- 发现新版本时「下载并安装」是主按钮，下载失败时主按钮是「重试」；验证码过期后只留「重新获取验证码」。\n- 小组件：4×4 一览各组顶部对齐、进度条加长；4×2 一览圆环和来源名放在一起，底部只留一行；2×2 环内文字统一一行；选择小组件时的预览跟随浅色/深色。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.16 直接覆盖安装即可。",
-  "published_at": "2026-12-01T07:34:35Z",
-  "apk_name": "yuliang-1.4.17.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.17/yuliang-1.4.17.apk",
+  "versionCode": 40,
+  "versionName": "1.4.18",
+  "changelog": "- 首页大圆环下面的重置时间精确到小时，例如「2天23小时后重置」；不到一天显示「5小时后重置」，不到一小时显示「20分钟后重置」。Grok、Antigravity、Gemini 都一样。\n- Grok 首页去掉了单独的「重置 · 每周」卡片，重置时间只在圆环下面显示一次；原来卡片里的「按现在的速度…」提示也一起去掉了。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.17 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.18/yuliang-1.4.18.apk",
+  "tag_name": "v1.4.18",
+  "name": "余光 1.4.18",
+  "body": "- 首页大圆环下面的重置时间精确到小时，例如「2天23小时后重置」；不到一天显示「5小时后重置」，不到一小时显示「20分钟后重置」。Grok、Antigravity、Gemini 都一样。\n- Grok 首页去掉了单独的「重置 · 每周」卡片，重置时间只在圆环下面显示一次；原来卡片里的「按现在的速度…」提示也一起去掉了。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.17 直接覆盖安装即可。",
+  "published_at": "2026-12-01T08:04:27Z",
+  "apk_name": "yuliang-1.4.18.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.18/yuliang-1.4.18.apk",
   "size": 16418005,
-  "sha256": "53bf85398fc66f1d4242644ef53532c1a0eb3b3df785fb83dc782681e5f5b6f4",
+  "sha256": "41e70dfd56301be2254c0e2a177cfd827f7f2be7352339e968fb8c9cf87f60ea",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@9e9a1b9ed50f850cc93655aab2c49d18b4d25a2d/apk/yuliang-1.4.17.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@9e9a1b9ed50f850cc93655aab2c49d18b4d25a2d/apk/yuliang-1.4.17.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@68474ce29b5e53d848dacd15b714e4396d55fbeb/apk/yuliang-1.4.18.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@68474ce29b5e53d848dacd15b714e4396d55fbeb/apk/yuliang-1.4.18.apk"
   ]
 }
