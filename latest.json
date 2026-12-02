@@ -1,18 +1,18 @@
 {
-  "versionCode": 46,
-  "versionName": "1.4.24",
-  "changelog": "- 每个反重力账号现在有自己的 tab。只有一个账号时仍叫 Antigravity；有多个时按登录顺序显示为 Antigravity(1)、Antigravity(2)…，环形图的套餐名下面会显示该账号的邮箱。\n- 反重力热力格卡片顶部的标题行去掉了。\n- 首页有 4 个及以上 tab 时，放不下会换到第二行，不再挤在一行里。左右滑动可以切换 tab，滑过两端会循环到另一头。\n- Grok「各产品用量」的华夫格和图例改为顶对齐。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.23 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.24/yuliang-1.4.24.apk",
-  "tag_name": "v1.4.24",
-  "name": "余光 1.4.24",
-  "body": "- 每个反重力账号现在有自己的 tab。只有一个账号时仍叫 Antigravity；有多个时按登录顺序显示为 Antigravity(1)、Antigravity(2)…，环形图的套餐名下面会显示该账号的邮箱。\n- 反重力热力格卡片顶部的标题行去掉了。\n- 首页有 4 个及以上 tab 时，放不下会换到第二行，不再挤在一行里。左右滑动可以切换 tab，滑过两端会循环到另一头。\n- Grok「各产品用量」的华夫格和图例改为顶对齐。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.23 直接覆盖安装即可。",
-  "published_at": "2026-12-01T19:39:10Z",
-  "apk_name": "yuliang-1.4.24.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.24/yuliang-1.4.24.apk",
+  "versionCode": 47,
+  "versionName": "1.4.25",
+  "changelog": "- Grok「各产品用量」方格改用 Apple 系统色，每个产品固定一种颜色，浅色和深色模式各自适配。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.24 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.25/yuliang-1.4.25.apk",
+  "tag_name": "v1.4.25",
+  "name": "余光 1.4.25",
+  "body": "- Grok「各产品用量」方格改用 Apple 系统色，每个产品固定一种颜色，浅色和深色模式各自适配。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.24 直接覆盖安装即可。",
+  "published_at": "2026-12-02T01:31:29Z",
+  "apk_name": "yuliang-1.4.25.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.25/yuliang-1.4.25.apk",
   "size": 16467089,
-  "sha256": "a21a9b56b90f345e608bb17ca3f8c6de503679e897ecad9f20cc6bf47389e811",
+  "sha256": "319a8bbbd1d1e334496fac3535b516c998edb1ca230525d039a4e2a347a9c846",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@9ee2aa20c9d19a91b52f4ae70d2c1697ed769c48/apk/yuliang-1.4.24.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@9ee2aa20c9d19a91b52f4ae70d2c1697ed769c48/apk/yuliang-1.4.24.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@9060335a532789e8d676a39f2623797329bfcc6a/apk/yuliang-1.4.25.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@9060335a532789e8d676a39f2623797329bfcc6a/apk/yuliang-1.4.25.apk"
   ]
 }
