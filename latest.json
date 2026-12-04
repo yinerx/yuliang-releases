@@ -1,18 +1,18 @@
 {
-  "versionCode": 47,
-  "versionName": "1.4.25",
-  "changelog": "- Grok「各产品用量」方格改用 Apple 系统色，每个产品固定一种颜色，浅色和深色模式各自适配。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.24 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.25/yuliang-1.4.25.apk",
-  "tag_name": "v1.4.25",
-  "name": "余光 1.4.25",
-  "body": "- Grok「各产品用量」方格改用 Apple 系统色，每个产品固定一种颜色，浅色和深色模式各自适配。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.24 直接覆盖安装即可。",
-  "published_at": "2026-12-02T01:31:29Z",
-  "apk_name": "yuliang-1.4.25.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.25/yuliang-1.4.25.apk",
+  "versionCode": 48,
+  "versionName": "1.4.26",
+  "changelog": "- 请求失败或登录过期时保留上次成功的额度显示，不再显示为 0。\n- 小组件登录过期时用单独的过期样式，数字保留。\n- 重新登录后先显示加载中。\n- 数据超过 24 小时未更新时提示「数据可能已过期」。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.25 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.26/yuliang-1.4.26.apk",
+  "tag_name": "v1.4.26",
+  "name": "余光 1.4.26",
+  "body": "- 请求失败或登录过期时保留上次成功的额度显示，不再显示为 0。\n- 小组件登录过期时用单独的过期样式，数字保留。\n- 重新登录后先显示加载中。\n- 数据超过 24 小时未更新时提示「数据可能已过期」。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.25 直接覆盖安装即可。",
+  "published_at": "2026-12-04T05:42:30Z",
+  "apk_name": "yuliang-1.4.26.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.26/yuliang-1.4.26.apk",
   "size": 16467089,
-  "sha256": "319a8bbbd1d1e334496fac3535b516c998edb1ca230525d039a4e2a347a9c846",
+  "sha256": "dacd0d7ed6afdcbd6840415b8c72e7bc52b8e1c3330bebd2480508c311db933c",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@9060335a532789e8d676a39f2623797329bfcc6a/apk/yuliang-1.4.25.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@9060335a532789e8d676a39f2623797329bfcc6a/apk/yuliang-1.4.25.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@9cb15cd54bddc1971e3b67839c06321bf87dbd16/apk/yuliang-1.4.26.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@9cb15cd54bddc1971e3b67839c06321bf87dbd16/apk/yuliang-1.4.26.apk"
   ]
 }
