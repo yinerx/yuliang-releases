@@ -1,18 +1,18 @@
 {
-  "versionCode": 48,
-  "versionName": "1.4.26",
-  "changelog": "- 请求失败或登录过期时保留上次成功的额度显示，不再显示为 0。\n- 小组件登录过期时用单独的过期样式，数字保留。\n- 重新登录后先显示加载中。\n- 数据超过 24 小时未更新时提示「数据可能已过期」。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.25 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.26/yuliang-1.4.26.apk",
-  "tag_name": "v1.4.26",
-  "name": "余光 1.4.26",
-  "body": "- 请求失败或登录过期时保留上次成功的额度显示，不再显示为 0。\n- 小组件登录过期时用单独的过期样式，数字保留。\n- 重新登录后先显示加载中。\n- 数据超过 24 小时未更新时提示「数据可能已过期」。\n\n功能和检查更新都没有改。签名和以前一致，从 1.4.25 直接覆盖安装即可。",
-  "published_at": "2026-12-04T05:42:30Z",
-  "apk_name": "yuliang-1.4.26.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.26/yuliang-1.4.26.apk",
+  "versionCode": 49,
+  "versionName": "1.4.27",
+  "changelog": "- 首页（Grok、反重力、Gemini）环形进度条端头的光圈缩小了一半，不再显得突兀或盖到内圈刻度。\n\n小组件和检查更新都没有改。签名和以前一致，从 1.4.26 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.27/yuliang-1.4.27.apk",
+  "tag_name": "v1.4.27",
+  "name": "余光 1.4.27",
+  "body": "- 首页（Grok、反重力、Gemini）环形进度条端头的光圈缩小了一半，不再显得突兀或盖到内圈刻度。\n\n小组件和检查更新都没有改。签名和以前一致，从 1.4.26 直接覆盖安装即可。",
+  "published_at": "2026-12-04T13:20:35Z",
+  "apk_name": "yuliang-1.4.27.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.27/yuliang-1.4.27.apk",
   "size": 16467089,
-  "sha256": "dacd0d7ed6afdcbd6840415b8c72e7bc52b8e1c3330bebd2480508c311db933c",
+  "sha256": "3408537bd67f7a4027c0fe2fe176a83c7550d965617bb8f954aec07b0778c2c5",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@9cb15cd54bddc1971e3b67839c06321bf87dbd16/apk/yuliang-1.4.26.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@9cb15cd54bddc1971e3b67839c06321bf87dbd16/apk/yuliang-1.4.26.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@a6dbd83f9993aa459abfb428c39d6224d7b7f1cc/apk/yuliang-1.4.27.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@a6dbd83f9993aa459abfb428c39d6224d7b7f1cc/apk/yuliang-1.4.27.apk"
   ]
 }
