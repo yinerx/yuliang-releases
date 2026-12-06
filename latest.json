@@ -1,18 +1,18 @@
 {
-  "versionCode": 49,
-  "versionName": "1.4.27",
-  "changelog": "- 首页（Grok、反重力、Gemini）环形进度条端头的光圈缩小了一半，不再显得突兀或盖到内圈刻度。\n\n小组件和检查更新都没有改。签名和以前一致，从 1.4.26 直接覆盖安装即可。",
-  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.27/yuliang-1.4.27.apk",
-  "tag_name": "v1.4.27",
-  "name": "余光 1.4.27",
-  "body": "- 首页（Grok、反重力、Gemini）环形进度条端头的光圈缩小了一半，不再显得突兀或盖到内圈刻度。\n\n小组件和检查更新都没有改。签名和以前一致，从 1.4.26 直接覆盖安装即可。",
-  "published_at": "2026-12-04T13:20:35Z",
-  "apk_name": "yuliang-1.4.27.apk",
-  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.27/yuliang-1.4.27.apk",
-  "size": 16467089,
-  "sha256": "3408537bd67f7a4027c0fe2fe176a83c7550d965617bb8f954aec07b0778c2c5",
+  "versionCode": 50,
+  "versionName": "1.4.28",
+  "changelog": "- 小组件改为 Grok、Gemini、反重力各自独立，每个来源都有自己的小组件：2×2 圆环、4×2 环 + 行、4×4 点阵。反重力有多个账号时，添加小组件时先选账号。\n- 旧的「额度一览」合并小组件下线。已放在桌面上的旧小组件，单一来源的会换成新样式，选了「全部」的会提示点按重新选择来源。\n- App 内新增「添加小组件」：设置 → 外观与显示 → 小组件，可以直接把支持的小组件放到桌面。\n- 小组件上的大数字跟着 App 里的「大数字显示」设置走。\n\n检查更新没有改。签名和以前一致，从 1.4.27 直接覆盖安装即可。",
+  "downloadUrl": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.28/yuliang-1.4.28.apk",
+  "tag_name": "v1.4.28",
+  "name": "余光 1.4.28",
+  "body": "- 小组件改为 Grok、Gemini、反重力各自独立，每个来源都有自己的小组件：2×2 圆环、4×2 环 + 行、4×4 点阵。反重力有多个账号时，添加小组件时先选账号。\n- 旧的「额度一览」合并小组件下线。已放在桌面上的旧小组件，单一来源的会换成新样式，选了「全部」的会提示点按重新选择来源。\n- App 内新增「添加小组件」：设置 → 外观与显示 → 小组件，可以直接把支持的小组件放到桌面。\n- 小组件上的大数字跟着 App 里的「大数字显示」设置走。\n\n检查更新没有改。签名和以前一致，从 1.4.27 直接覆盖安装即可。",
+  "published_at": "2026-12-06T16:31:54Z",
+  "apk_name": "yuliang-1.4.28.apk",
+  "apk_url": "https://github.com/yinerx/yuliang-releases/releases/download/v1.4.28/yuliang-1.4.28.apk",
+  "size": 16887506,
+  "sha256": "ee60950752e2f73ee622360c4ad88e76d6a88688c1bad13a0df9a30541b3f899",
   "apk_mirrors": [
-    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@a6dbd83f9993aa459abfb428c39d6224d7b7f1cc/apk/yuliang-1.4.27.apk",
-    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@a6dbd83f9993aa459abfb428c39d6224d7b7f1cc/apk/yuliang-1.4.27.apk"
+    "https://cdn.jsdelivr.net/gh/yinerx/yuliang-releases@a2477216794d1b467dfa8f8ff9e5f698f896c310/apk/yuliang-1.4.28.apk",
+    "https://fastly.jsdelivr.net/gh/yinerx/yuliang-releases@a2477216794d1b467dfa8f8ff9e5f698f896c310/apk/yuliang-1.4.28.apk"
   ]
 }
